@@ -1,0 +1,5 @@
+#!/bin/sh
+
+clear
+echo "This is a test of the st help keybind!"
+echo "It is still work in progress, I will get to writing documentation and stuff here soon!"
